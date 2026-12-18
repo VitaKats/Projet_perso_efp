@@ -18,18 +18,8 @@ sourcer le lien de l'image dansle href et boom ca marche.
 
 
 
-le cookie check!
-"      .cookieCheck {
-          position: absolute;
-          left: -9999px;
-      }"
-allor la lui il ma vraiment casser la tete parceque je pouvais pas le mettre correctement et je m'excuse de
-cette part mais j'ai du utiliser l'IA car je ne pouvais pas le mettre aux bon endroits,
-j'espere que ca vosu derange pas l'utilisation de l'IA pour un seule petit truc mais je sais que vous
-aller voir le code et vous allez vous demander pourquoi cest -9999, je sais pas l'IA l'as mis en -9999 et ca a marcher..
+Le cookie check
 
-desoler encore une fois pour l'utilisation
-de l'ia mais j'espere que parceque c'est juste un petit trucs j'aurais aucun soucis avec vous.
-
+allor la lui il ma vraiment casser la tete parceque je pouvais pas le mettre correctement et je m'excuse.
 
 - VK
