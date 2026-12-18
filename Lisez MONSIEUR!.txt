@@ -1,0 +1,35 @@
+Summary du sites et raisons pour quelque utilisations de variables et etc..
+
+
+Bonjour/bonsoir monsieur j'ecris ca pour m'expliquer comment j'ai fait pour creer le site,
+c'etait pas faciles mais j'ai quand meme apris plusieurs trucs
+que je pourais utiliser dans le future qui me sauveras TELLEMENT de temps
+
+
+
+ALLOR.
+
+les images
+
+les images je l'ai directement liee aux sources qui viennent du site au lieux de les installer un par un.
+ET apres les donnner leur propres directory et apres ecrires a chaque foi leurs directory perso ca ma pris beaucoup
+du temps et j'ai remarquer en cherchent quelque video que je peux directmenet juste
+sourcer le lien de l'image dansle href et boom ca marche.
+
+
+
+le cookie check!
+"      .cookieCheck {
+          position: absolute;
+          left: -9999px;
+      }"
+allor la lui il ma vraiment casser la tete parceque je pouvais pas le mettre correctement et je m'excuse de
+cette part mais j'ai du utiliser l'IA car je ne pouvais pas le mettre aux bon endroits,
+j'espere que ca vosu derange pas l'utilisation de l'IA pour un seule petit truc mais je sais que vous
+aller voir le code et vous allez vous demander pourquoi cest -9999, je sais pas l'IA l'as mis en -9999 et ca a marcher..
+
+desoler encore une fois pour l'utilisation
+de l'ia mais j'espere que parceque c'est juste un petit trucs j'aurais aucun soucis avec vous.
+
+
+- VK

@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About | La Pazza Gioia</title>
+    <style>
+      * {
+          box-sizing: border-box;
+      }
+      html {
+          scroll-behavior: smooth;
+      }
+      body {
+          margin: 0;
+          background: #3c3937;
+          color: #eee;
+          font: 16px/1.6 Arial, sans-serif;
+      }
+      img {
+          display: block;
+          max-width: 100%;
+      }
+      a {
+          color: inherit;
+      }
+      h1, h2, h3 {
+          font-family: Georgia, serif;
+          font-weight: 400;
+          line-height: 1.2;
+      }
+      h1 {
+          font-size: 52px;
+      }
+      h2 {
+          font-size: 42px;
+      }
+      header {
+          position: absolute;
+          z-index: 2;
+          top: 0;
+          left: 0;
+          display: flex;
+          width: 100%;
+          align-items: center;
+          justify-content: space-between;
+          padding: 32px 6%;
+      }
+      .logo {
+          width: 180px;
+      }
+      header details {
+          display: none;
+          position: static;
+      }
+      header summary {
+          display: none;
+          width: 40px;
+          height: 16px;
+          border-top: 1px solid white;
+          border-bottom: 1px solid white;
+          cursor: pointer;
+          list-style: none;
+      }
+      header summary::-webkit-details-marker {
+          display: none;
+      }
+      .wideNav {
+          display: flex;
+          align-items: center;
+          gap: 20px;
+      }
+      .wideNav a {
+          color: white;
+          font-size: 14px;
+          text-decoration: none;
+          white-space: nowrap;
+      }
+      .wideNav a:hover {
+          color: #d3b58f;
+      }
+      .wideNav a:last-child {
+          padding: 10px 16px;
+          border: 1px solid white;
+          font-size: 11px;
+          letter-spacing: 1px;
+          text-transform: uppercase;
+      }
+      .footer {
+          padding: 40px 6%;
+          background: #292725;
+          color: #ddd;
+      }
+      .footer nav {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 18px;
+          margin-top: 20px;
+      }
+      .footer nav a {
+          text-decoration: none;
+      }
+      .footer p {
+          margin-bottom: 8px;
+      }
+      .cookieCheck {
+          position: absolute;
+          left: -9999px;
+      }
+      .cookieBanner {
+          position: fixed;
+          z-index: 5;
+          right: 0;
+          bottom: 0;
+          left: 0;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 20px;
+          padding: 16px 3%;
+          background: #171615;
+          color: #eee;
+          font-size: 13px;
+      }
+      .cookieBanner p {
+          max-width: 520px;
+          margin: 0;
+      }
+      .cookieBanner label {
+          padding: 11px 18px;
+          border: 1px solid white;
+          cursor: pointer;
+          font-size: 11px;
+          text-transform: uppercase;
+      }
+      #cookie:checked + .cookieBanner {
+          display: none;
+      }
+      @media (max-width: 700px) {
+          header {
+              padding: 24px;
+          }
+          .logo {
+              width: 140px;
+          }
+          .wideNav {
+              display: none;
+          }
+          header details {
+              position: relative;
+              display: block;
+          }
+          header summary {
+              display: block;
+          }
+          header nav {
+              position: absolute;
+              top: 40px;
+              right: 0;
+              display: none;
+              width: 260px;
+              padding: 20px;
+              background: #292725;
+          }
+          header details[open] nav {
+              display: block;
+          }
+          header nav a {
+              display: block;
+              padding: 8px;
+              color: white;
+              text-decoration: none;
+          }
+          header nav a:last-child {
+              margin-top: 8px;
+              border: 1px solid white;
+          }
+          h1 {
+              font-size: 42px;
+          }
+          h2 {
+              font-size: 36px;
+          }
+          .cookieBanner {
+              align-items: flex-start;
+              flex-wrap: wrap;
+              padding: 14px;
+          }
+          .cookieBanner p {
+              width: 100%;
+          }
+      }
+      .aboutPage {
+          background: #d2cbc1;
+          color: #252321;
+      }
+      .aboutPage main {
+          padding-top: 235px;
+      }
+      .aboutPage main > section {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 0;
+          padding: 0;
+          background: none;
+          color: inherit;
+      }
+      .aboutPage main > section img {
+          width: 100%;
+          height: 620px;
+          object-fit: cover;
+      }
+      .aboutPage main > section div {
+          align-self: center;
+          padding: 50px 12%;
+      }
+      .aboutPage h1, .aboutPage h2 {
+          font-size: 34px;
+      }
+      .aboutPage .wideImage {
+          max-height: 700px;
+      }
+      .smallTitle {
+          color: #c8a479;
+          font-size: 12px;
+          letter-spacing: 2px;
+          text-transform: uppercase;
+      }
+      .light .smallTitle {
+          color: #936c45;
+      }
+      @media (max-width: 700px) {
+          .aboutPage main {
+              padding-top: 160px;
+          }
+          .aboutPage main > section {
+              grid-template-columns: 1fr;
+          }
+          .aboutPage main > section img {
+              height: auto;
+              max-height: 500px;
+          }
+          .aboutPage main > section div {
+              padding: 35px 24px;
+          }
+      }
+    </style>
+  </head>
+  <body class="aboutPage">
+    <!-- Header -->
+    <header>
+      <a href="index.html">
+        <img class="logo" src="https://images.squarespace-cdn.com/content/v1/65302c6f435161152880f165/6d88f7c9-828a-4c88-b855-b0ab3a5a1d69/LaPazzaGioia-Logo.png?format=300w" alt="La Pazza Gioia">
+      </a>
+      <nav class="wideNav">
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="takeaway.html">Takeaway</a>
+        <a href="catering.html">Catering</a>
+        <a href="groups_private_events.html">Groups &amp; Private Events</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/lapazzagioia_bruxelles/">Instagram</a>
+        <a href="https://book.restomanager.net/reservations/690f0686c565a6cf3202df34?language=en">Book a table</a>
+      </nav>
+      <details>
+        <summary aria-label="Ouvrir le menu"></summary>
+        <nav>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="takeaway.html">Takeaway</a>
+          <a href="catering.html">Catering</a>
+          <a href="groups_private_events.html">Groups &amp; Private Events</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://www.instagram.com/lapazzagioia_bruxelles/">Instagram</a>
+          <a href="https://book.restomanager.net/reservations/690f0686c565a6cf3202df34?language=en">Book a table</a>
+        </nav>
+      </details>
+    </header>
+    <!-- History -->
+    <main>
+      <section class="light columns">
+        <img src="https://images.squarespace-cdn.com/content/v1/65302c6f435161152880f165/1b4fb09b-85b0-4ee3-b61b-7e9816d5a53b/LaPazzaGioia_16.jpg?format=1200w" alt="La Pazza Gioia restaurant">
+        <div>
+          <p class="smallTitle">Our story</p>
+          <h1>Welcome to La Pazza Gioia: Your Taste of Authentic Italy in Brussels</h1>
+          <p>Experience the true joy of Italian cuisine right here in Brussels. La Pazza Gioia is more than just a new restaurant and pizzeria — it is a culinary passion project committed to bringing genuine, traditional Italian flavors to the city.</p>
+          <p>We believe that exceptional Italian food starts with exceptional ingredients. That is why we are passionately dedicated to crafting delicious, authentic dishes using only the freshest and highest quality ingredients. From our rich sauces to our perfect pizza dough, every plate is prepared with the care and tradition of Italy.</p>
+        </div>
+      </section>
+      <section class="columns">
+        <img src="https://images.squarespace-cdn.com/content/v1/65302c6f435161152880f165/57f19079-2f2b-43c1-9a2c-04f2ad5437ba/LaPazzaGioia_17.jpg?format=1000w" alt="Italian food">
+        <div>
+          <p class="smallTitle">Our menu specialties</p>
+          <h2>Our Menu Specialties</h2>
+          <p>At La Pazza Gioia, we bring the vibrant culinary spirit of Southern Italy to your table. Our menu is built upon authenticity, tradition, and innovation, ensuring a memorable dining experience.</p>
+          <h2>The Neapolitan Pizza Tradition</h2>
+          <p>Experience pizza the way it was meant to be. Our pizzas are crafted strictly following the true tradition of Neapolitan pizza, featuring a beautifully soft, slightly charred crust and balanced, high-quality toppings. It's an art form you can taste.</p>
+          <h2>Innovative and Fresh Pastas</h2>
+          <p>Indulge in our range of pasta dishes, where classic techniques meet modern flair. Our pastas are made with fresh and always innovative sauces, designed to surprise and delight your palate while honoring the depth of Italian flavor.</p>
+          <h2>Discover the Panuozzi</h2>
+          <p>These are traditional Neapolitan sandwiches made using our exquisite pizza dough, baked until golden and filled with delicious, savory ingredients.</p>
+        </div>
+      </section>
+      <img class="wideImage" src="https://images.squarespace-cdn.com/content/v1/65302c6f435161152880f165/8b5e6f81-d0e1-425c-9582-46a0b053535c/LaPazzaGioia_18.jpg?format=1400w" alt="A dish from the restaurant">
+    </main>
+    <!-- Cookies -->
+    <input class="cookieCheck" id="cookie" type="checkbox">
+    <div class="cookieBanner">
+      <p>By using this website, you agree to our use of cookies. We use cookies to provide you with a great experience and help our website run effectively.</p>
+      <label for="cookie">Decline</label>
+      <label for="cookie">Accept</label>
+    </div>
+    <!-- Footer -->
+    <footer class="footer">
+      <p><b>La Pazza Gioia</b><br>Rue Archimède 43, 1000 Brussels, Belgium<br><a href="mailto:welcome@lapazzagioia.be">welcome@lapazzagioia.be</a> · <a href="tel:026728903">02 672 89 03</a></p>
+      <p>Restaurant: Monday to Friday 12:00 to 15:00 and 18:00 to 22:00. Saturday 18:30 to 22:00. Otherwise, Sunday we are closed</p>
+      <a href="https://book.restomanager.net/reservations/690f0686c565a6cf3202df34?language=en">Book a table</a>
+      <nav>
+        <a href="https://www.instagram.com/lapazzagioia_bruxelles/">Instagram</a>
+        <a href="https://www.facebook.com/lapazzagioiabrussels">Facebook</a>
+      </nav>
+    </footer>
+  </body>
+</html>
